@@ -1,4 +1,10 @@
 == Controller Firmware ==
+=== Version 20180305 ===
+* Download link '''[https://canaan.io/downloads/software/avalon821/openwrt/20180305/ Firmware - 20180305]'''
+* CGMiner: Optimize the frequency setting and getting
+* LuCI: Add Chinese and Russian support
+* LuCI: Add overclocking setting for developer
+
 === Version 20171216 ===
 * Download link '''[https://canaan.io/downloads/software/avalon821/openwrt/20171216/ Firmware - 20171216]'''
 * First controller's firmware for A821
@@ -7,6 +13,14 @@
 * Notice: ONLY for testing purpose
 
 == MM Firmware ==
+=== Version 8211803-7b8eb80 ===
+* Download link '''[https://canaan.io/downloads/software/avalon821/mm/2018-03-05/ 2018-03-05]'''
+* Fix the led doesn't display red when the miner too hot
+* Fix the INVALIDPMU and HUFAILED display when the miner is running
+* Update the miner too hot protection
+* Optimize temperature and voltage reading
+* Add overclocking info support
+
 === Version 8211712-16c14b0 ===
 * Download link '''[https://canaan.io/downloads/software/avalon821/mm/2017-12-27/ 2017-12-27]'''
 * Fix led status
