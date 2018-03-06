@@ -13,8 +13,8 @@
 * Notice: ONLY for testing purpose
 
 == MM Firmware ==
-=== Version 8211803-7b8eb80 ===
-* Download link '''[https://canaan.io/downloads/software/avalon821/mm/2018-03-05/ 2018-03-05]'''
+=== Version 8211803-14b0f10 ===
+* Download link '''[https://canaan.io/downloads/software/avalon821/mm/2018-03-06/ 2018-03-06]'''
 * Fix the led doesn't display red when the miner too hot
 * Fix the INVALIDPMU and HUFAILED display when the miner is running
 * Update the miner too hot protection
