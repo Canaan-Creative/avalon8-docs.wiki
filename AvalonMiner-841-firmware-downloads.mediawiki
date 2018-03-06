@@ -7,8 +7,8 @@
 * Notice: ONLY for testing purpose
 
 == MM Firmware ==
-=== Version 8411803-7b8eb80 ===
-* Download link '''[https://canaan.io/downloads/software/avalon841/mm/2018-03-05/ 2018-03-05]'''
+=== Version 8411803-14b0f10 ===
+* Download link '''[https://canaan.io/downloads/software/avalon841/mm/2018-03-06/ 2018-03-06]'''
 * Fix the led doesn't display red when the miner too hot
 * Update the miner too hot protection
 * Fix the total asic always display 0
