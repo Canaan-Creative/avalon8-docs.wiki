@@ -1,5 +1,6 @@
 # [[AvalonMiner 821 firmware downloads]]
 # [[AvalonMiner 841 firmware downloads]]
+# [[AvalonMiner 851 firmware downloads]]
 # [[AvalonMiner 8 development]]
 # [[AvalonMiner error code]]
 # [[AvalonMiner LEDs]]
