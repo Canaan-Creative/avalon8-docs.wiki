@@ -3,6 +3,10 @@
 * Download link '''[https://canaan.io/downloads/software/avalon851/openwrt/20180605/ Avalon Firmware - 20180605]'''
 * First controller's firmware for A851
 
+=== Version 20180628 ===
+* Download link '''[https://canaan.io/downloads/software/avalon851/openwrt/20180628/ Avalon Firmware - 20180628]'''
+* Updat the chip hashrate
+
 === Next Testing ===
 * Notice: ONLY for testing purpose
 
@@ -10,6 +14,10 @@
 === Version 8511806-6ea0880 ===
 * Download link '''[https://canaan.io/downloads/software/avalon851/mm/2018-06-06/ 2018-06-06]'''
 * First MM's firmware for A851
+
+=== Version 8511806-1c752f0 ===
+* Download link '''[https://canaan.io/downloads/software/avalon851/mm/2018-06-28/ 2018-06-28]'''
+* Optimization of chip control
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
