@@ -29,3 +29,9 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
+
+== PMU Firmware ==
+=== Version 8C1808-1ba7cb10 ===
+* Download link '''[https://canaan.io/downloads/software/avalon851/pmu/2018-08-07/ 2018-08-07]'''
+* Adjust the order of setting voltage
+* Ignore check pg when setting voltage
