@@ -42,6 +42,10 @@
 * Notice: ONLY for testing purpose
 
 == Hash test Firmware ==
+=== Version 8211810-b54a5d0 ===
+* Download link '''[https://canaan.io/downloads/software/avalon821/hash_test/2018-10-29/ 2018-10-29]'''
+* Add V1.8 and V12 control output
+
 === Version 8211712-ca5cf70 ===
 * Download link '''[https://canaan.io/downloads/software/avalon821/hash_test/2017-12-25/ 2017-12-25]'''
 * Increase the test voltage
