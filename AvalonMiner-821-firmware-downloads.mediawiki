@@ -12,6 +12,13 @@
 === Next Testing ===
 * Notice: ONLY for testing purpose
 
+=== Feature builds ===
+This is used for some features, we will not update them frequently.
+
+==== NiceHash feature ====
+* Download link '''[https://canaan.io/downloads/software/avalon821/openwrt/nicehash/20190711/ Avalon Firmware - 20190711]'''
+* Support NiceHash
+
 == MM Firmware ==
 === Version 8211803-14b0f10 ===
 * Download link '''[https://canaan.io/downloads/software/avalon821/mm/2018-03-06/ 2018-03-06]'''
